@@ -78,7 +78,7 @@ function civicrm_api3_mosaico_template_get($params) {
       $templatePath = $urlParts['path'];
       $currentURL =  \Civi::paths()->getVariable('cms.root', 'url') . $templatePath;
     } else {
-      $currentURL = $baseTemplateURL;
+      $currentURL = $CRM_Utils_System::baseURL() . $baseTemplateURL;
     }
 
     $metaData['template'] = $currentURL;
