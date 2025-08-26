@@ -15,8 +15,8 @@
     <url desc="Support">https://github.com/veda-consulting-company/uk.co.vedaconsulting.mosaico/issues</url>
     <url desc="Licensing">http://www.gnu.org/licenses/agpl-3.0.html</url>
   </urls>
-  <releaseDate>2024-09-06</releaseDate>
-  <version>3.6</version>
+  <releaseDate>2025-08-26</releaseDate>
+  <version>3.6.1725615009+dev-30181</version>
   <develStage>stable</develStage>
   <compatibility>
     <ver>5.65</ver>
@@ -26,7 +26,7 @@
     <ext>org.civicrm.search_kit</ext>
     <ext>org.civicrm.afform</ext>
   </requires>
-  <comments>To help contribute please contact us on support@vedaconsulting.co.uk or initiate a conversation / issue on github.</comments>
+  <comments>To help contribute please contact us on support@vedaconsulting.co.uk or initiate a conversation / issue on github. Patches for multi Language for Gruene-euc. Might not be needed for 3.8+. See #30181 for details</comments>
   <civix>
     <namespace>CRM/Mosaico</namespace>
     <format>23.02.1</format>

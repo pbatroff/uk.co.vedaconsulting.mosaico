@@ -79,8 +79,10 @@ function civicrm_api3_mosaico_template_get($params) {
       $urlParts = parse_url($baseTemplateURL);
       $templatePath = $urlParts['path'];
       $currentURL = CRM_Utils_System::baseURL() . $templatePath;
+      // manually patched, see https://github.com/veda-consulting-company/uk.co.vedaconsulting.mosaico/issues/567#issuecomment-1    468626246 for more information
+      $currentURL = CRM_Utils_File::addTrailingSlash(CIVICRM_UF_BASEURL, '/') . $templatePath;
     } else {
-      $currentURL = $baseTemplateURL;
+      $currentURL = CRM_Utils_System::baseURL() . $baseTemplateURL;
     }
 
     $metaData['template'] = $currentURL;
